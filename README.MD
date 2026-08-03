@@ -94,12 +94,20 @@ AI-powered greeting card generator using Generative AI for personalized message 
 
 ---
 
-# 📜 Certifications
+# 📜 Certifications & Professional Training
 
-- IBM Generative AI Engineering Professional Certificate
-- Google Cloud – Generative AI
-- Google Cloud – Security Principles
+- 🎓 ExcelR – Generative AI Engineering Program
+  - Enterprise RAG Development
+  - LangChain & Google Gemini
+  - Vector Databases (FAISS)
+  - AI Application Development
+  - Team-based Enterprise Project
 
+- 🏅 IBM Generative AI Engineering Professional Certificate
+
+- ☁️ Google Cloud – Generative AI
+
+- 🔐 Google Cloud – Security Principles in Cloud Computing
 ---
 
 # 📊 GitHub Statistics
