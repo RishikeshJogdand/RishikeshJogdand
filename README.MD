@@ -73,19 +73,30 @@ AI-powered greeting card generator using Generative AI.
 
 # 📜 Certifications & Professional Training
 
-- 🎓 ExcelR – Generative AI Engineering Program
-  - Enterprise RAG Development
-  - LangChain & Google Gemini
-  - Vector Databases (FAISS)
-  - AI Application Development
-  - Team-based Enterprise Project
+### 🥇 Certificate of Excellence
+**EXCELR – Generative AI + Prompt Engineering + ChatGPT**
 
-- 🏅 IBM Generative AI Engineering Professional Certificate
+Awarded for **Outstanding Performance** in the Generative AI programme.
 
-- ☁️ Google Cloud – Generative AI
+📄 **Certificate:** [View Certificate](./certificates/EXCELR_Certificate_of_Excellence.pdf)
 
-- 🔐 Google Cloud – Security Principles in Cloud Computing
 ---
+
+### 🎓 EXCELR – Enterprise Generative AI Engineering Program
+
+- Enterprise RAG Development
+- LangChain & Google Gemini
+- Vector Databases (FAISS)
+- AI Application Development
+- Team-based Enterprise Project
+
+---
+
+### ☁️ Google Cloud – Generative AI
+
+---
+
+### 🔐 Google Cloud – Security Principles in Cloud Computing
 
 # 📫 Connect
 
