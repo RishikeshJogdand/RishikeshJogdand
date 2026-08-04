@@ -73,12 +73,25 @@ AI-powered greeting card generator using Generative AI.
 
 # 📜 Certifications & Professional Training
 
-### 🥇 Certificate of Excellence
-**EXCELR – Generative AI + Prompt Engineering + ChatGPT**
+## 🥇 EXCELR – Certificate of Excellence
 
-Awarded for **Outstanding Performance** in the Generative AI programme.
+**Generative AI + Prompt Engineering + ChatGPT**
 
-📄 **Certificate:** [View Certificate](./certificates/EXCELR_Certificate_of_Excellence.pdf)
+Awarded for **Outstanding Performance**.
+
+📄 [View Certificate](./Certificates/Rishikesh%20Jogdand.pdf)
+
+---
+
+## ☁️ Google Cloud – Generative AI
+
+📄 [View Certificate](./Certificates/Gen%20AI-%20Beyond%20the%20Chatbot%202.pdf)
+
+---
+
+## 🔐 Google Cloud – Security Principles in Cloud Computing
+
+📄 [View Certificate](./Certificates/Introduction%20to%20Security%20Principles%20in%20Cloud%20Computing.pdf)
 
 ---
 
@@ -89,14 +102,6 @@ Awarded for **Outstanding Performance** in the Generative AI programme.
 - Vector Databases (FAISS)
 - AI Application Development
 - Team-based Enterprise Project
-
----
-
-### ☁️ Google Cloud – Generative AI
-
----
-
-### 🔐 Google Cloud – Security Principles in Cloud Computing
 
 # 📫 Connect
 
