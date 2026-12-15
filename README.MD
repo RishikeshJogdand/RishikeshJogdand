@@ -1,116 +1,125 @@
 <h1 align="center">Hi 👋, I'm Rishikesh Jogdand</h1>
 
-<h3 align="center">Cloud Engineer | DevSecOps Engineer | Generative AI Developer</h3>
+<h3 align="center">Cloud & AI Engineer | AWS | DevSecOps | RAG & LLM Systems</h3>
 
 <p align="center">
-Building secure cloud infrastructure, intelligent AI applications, and automation solutions.
+Building secure cloud infrastructure, AI-powered applications, and evidence-driven engineering prototypes.
 </p>
 
 <p align="center">
 <a href="https://linkedin.com/in/j-r-306ba635b">LinkedIn</a> •
 <a href="https://github.com/RishikeshJogdand">GitHub</a> •
-<a href="https://x.com/RishiAIXCloud">X (Twitter)</a>
+<a href="https://x.com/RishiAIXCloud">X</a>
+</p>
+
+<p align="center">
+📍 Pune, India · Open to international opportunities
 </p>
 
 ---
 
-## 🚀 About Me
+## 🔬 Current Research — OMNIS
 
-🔹 Cloud Engineer focused on AWS, DevSecOps, and Infrastructure Automation
+**OMNIS — Universal System Understanding Intelligence**
 
-🔹 Building Enterprise RAG, LLM, and Generative AI applications
+An independent research initiative exploring evidence-based system identification, mathematical modelling, parameter estimation, and independent validation.
 
-🔹 Passionate about Cloud Security, AI Engineering, and Production-ready Systems
+**Current release:** Beta 0.1  
+**Initial domain:** Physics — damped spring-mass system  
+**Project status:** Research prototype using synthetic data
 
-🔹 Always learning, building, and contributing to real-world projects
+The current demonstrator implements:
+- A damped spring-mass simulator and controlled noisy observations.
+- Nonlinear estimation of mass, damping, and stiffness using SciPy.
+- Independent prediction validation on a separate synthetic experiment.
+- Multi-frequency experiment comparison and repeated-trial robustness analysis.
+- Residual, parameter-correlation, condition-number, and initial-condition diagnostics.
 
----
+**Reproducibility:** The Beta 0.1 fresh-clone validation run completed with 28 passing automated tests in the tested Python 3.14.2 environment.
 
-## 🛠 Tech Stack
+[Explore OMNIS — source code, experiments and research documentation](https://github.com/RishikeshJogdand/OMNIS)
 
-### ☁️ Cloud
-AWS • GCP • Azure
-
-### 🤖 AI & LLM
-LangChain • Google Gemini • FAISS • Hugging Face • Streamlit
-
-### ⚙️ DevOps
-Docker • Kubernetes • Terraform • Jenkins • GitHub Actions
-
-### 💻 Programming
-Python • Bash • YAML
-
-### 🔒 Security
-IAM • DevSecOps • OWASP • Cloud Security
+> The broader goal of universal system understanding is a research objective. Beta 0.1 does not demonstrate universal intelligence, real-world sensor validation, or autonomous hypothesis generation.
 
 ---
 
-# 🚀 Featured Projects
+## ☁️ Cloud & Platform Engineering
 
-## 📚 Enterprise RAG PDF Assistant
+- **Cloud:** AWS (EC2, S3, IAM, VPC, Lambda, CloudWatch), GCP, Azure
+- **Infrastructure as Code:** Terraform, CloudFormation
+- **Containers & orchestration:** Docker, Kubernetes
+- **CI/CD:** Jenkins, GitHub Actions, GitLab CI/CD
+- **Observability:** Prometheus, Grafana, ELK Stack
 
-Enterprise-grade Retrieval-Augmented Generation chatbot using LangChain, Google Gemini, FAISS and Streamlit.
+## 🔐 DevSecOps & Cloud Security
 
----
+- IAM and cloud security fundamentals
+- Secure CI/CD and infrastructure automation
+- SAST, SCA, container and IaC security scanning
+- Tools: Trivy, Checkov, tfsec, SonarQube
+- OWASP and cloud security practices
 
-## ☁️ TriCloudSentinel
+## 🤖 AI Engineering & Generative AI
 
-Multi-cloud security monitoring platform across AWS, Azure, GCP and IBM Cloud.
-
----
-
-## 🔐 Fail2Ban AWS Project
-
-Automated intrusion detection using AWS CloudWatch, SNS and Fail2Ban.
-
----
-
-## 🎨 AI Greeting Card Assistant
-
-AI-powered greeting card generator using Generative AI.
-
----
-
-# 📜 Certifications & Professional Training
-
-## 🥇 EXCELR – Certificate of Excellence
-
-**Generative AI + Prompt Engineering + ChatGPT**
-
-Awarded for **Outstanding Performance**.
-
-📄 [View Certificate](./Certificates/Rishikesh%20Jogdand.pdf)
+- Retrieval-Augmented Generation (RAG) applications
+- LLM application development and prompt engineering
+- LangChain, Google Gemini and OpenAI APIs
+- FAISS vector search
+- Hugging Face and Streamlit
+- Python-based AI application development
 
 ---
 
-## ☁️ Google Cloud – Generative AI
+## 🚀 Selected Projects
 
-📄 [View Certificate](./Certificates/Gen%20AI-%20Beyond%20the%20Chatbot%202.pdf)
+### [OMNIS — System Understanding Research](https://github.com/RishikeshJogdand/OMNIS)
+A scientific-computing research prototype for synthetic system identification, parameter estimation, and independent model validation.
+
+### [Enterprise RAG PDF Assistant](https://github.com/RishikeshJogdand/Enterprise-RAG-PDF-Assistant)
+A document question-answering application using LangChain, Google Gemini, FAISS and Streamlit.
+
+### [TriCloudSentinel](https://github.com/RishikeshJogdand/TriCloudSentinel-demo)
+A multi-cloud security monitoring and automated-remediation demonstration.
+
+### [Fail2Ban AWS Security Automation](https://github.com/RishikeshJogdand/fail2ban-aws-project)
+An intrusion-detection and notification workflow integrating Fail2Ban with AWS CloudWatch and SNS.
+
+### [AI Greeting Card Assistant](https://github.com/RishikeshJogdand/AI-Greeting-Card-Assistant)
+A Streamlit-based generative AI greeting-card application powered by Google Gemini.
 
 ---
 
-## 🔐 Google Cloud – Security Principles in Cloud Computing
+## 🛠 Technology Stack
 
-📄 [View Certificate](./Certificates/Introduction%20to%20Security%20Principles%20in%20Cloud%20Computing.pdf)
+| Area | Technologies |
+|---|---|
+| Cloud | AWS, GCP, Azure |
+| Infrastructure | Terraform, CloudFormation |
+| DevOps | Docker, Kubernetes, Jenkins, GitHub Actions |
+| Security | IAM, Trivy, Checkov, SonarQube |
+| AI & LLMs | LangChain, Gemini, OpenAI, Hugging Face |
+| Vector Search | FAISS |
+| Programming | Python, Bash, YAML |
+| Scientific Computing | NumPy, SciPy, Pandas, Matplotlib |
+| Testing | Pytest |
 
 ---
 
-### 🎓 EXCELR – Enterprise Generative AI Engineering Program
+## 🎓 Certifications & Professional Training
 
-- Enterprise RAG Development
-- LangChain & Google Gemini
-- Vector Databases (FAISS)
-- AI Application Development
-- Team-based Enterprise Project
+- **Google Cloud** — Generative AI
+- **Google Cloud** — Security Principles in Cloud Computing
+- **EXCELR** — Certificate of Excellence: Generative AI, Prompt Engineering and ChatGPT
+- **EXCELR** — Enterprise Generative AI Engineering Program
 
-# 📫 Connect
+[View EXCELR Certificate](./Certificates/Rishikesh%20Jogdand.pdf) · [View Google Cloud Generative AI Certificate](./Certificates/Gen%20AI-%20Beyond%20the%20Chatbot%202.pdf) · [View Google Cloud Security Certificate](./Certificates/Introduction%20to%20Security%20Principles%20in%20Cloud%20Computing.pdf)
 
-📍 Pune, India
+---
 
-💼 LinkedIn
-https://linkedin.com/in/j-r-306ba635b
+## 📫 Connect
 
-🐦 X
-https://x.com/RishiAIXCloud
+- LinkedIn: https://linkedin.com/in/j-r-306ba635b
+- GitHub: https://github.com/RishikeshJogdand
+- X: https://x.com/RishiAIXCloud
 
-⭐ Thanks for visiting my profile!
+**Research first. Evidence before conclusions.**
